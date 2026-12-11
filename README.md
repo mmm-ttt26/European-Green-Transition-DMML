@@ -31,14 +31,24 @@ Data sources and download instructions are provided in the `raw data` folder.
 - `edgar_data.ipynb` – Emission analysis, clustering and forecasting.
 - `raw data/` – Input datasets and data acquisition instructions.
 
+
 ## Running the Project
 
 1. Download or clone this repository.
 2. Obtain the KOHESIO datasets by following the instructions in the `raw data` folder.
 3. Ensure that all required datasets are located in the `raw data` folder.
-4. Install the required Python libraries.
-5. Open the notebooks using Jupyter Notebook or JupyterLab.
-6. Run all cells in sequential order.
+4. Open a terminal in the main project folder and install the required Python libraries using:
+
+   `pip install -r requirements.txt`
+
+5. Launch Jupyter Notebook using:
+
+   `jupyter notebook`
+
+6. Open the following notebooks and run all cells in sequential order:
+
+   - `kohesio_data.ipynb`
+   - `edgar_data.ipynb`
 
 ## Key Findings
 
