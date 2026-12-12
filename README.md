@@ -1,10 +1,5 @@
 # Data Mining and Machine Learning for European Green Transition and Greenhouse Gas Emission Analysis
 
-**Author:** Meltem Taskin Cetinkaya  
-**Programme:** MSc in Data Analytics  
-**Institution:** National College of Ireland  
-**Module:** Data Mining and Machine Learning  
-**Year:** 2026
 
 ## Project Overview
 
